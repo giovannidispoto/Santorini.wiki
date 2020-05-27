@@ -13,11 +13,14 @@ Yes, it is optional and you can not use it
 ## Settings List
 One line for each setting (The order is not important)
 
+### -ServerPort
+***
 1. Set a different port for the server:
 ```
 serverPort:4000
 ```
 N.B: Remember that you can choose a port between 1024 and 65535 inclusive, respect the syntax
+***
 
 ## What happens if I don't respect the syntax?
 The default values will be loaded
