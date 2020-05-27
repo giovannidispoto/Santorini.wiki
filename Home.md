@@ -24,7 +24,7 @@ The default one is dark
 java -jar SantoriniClient.jar cli
 ```
 
-## Server Setup ⚙️
+## Client Setup ⚙️
 An overview about the server parameters <br/>
 |Parameter|Example|Description|
 |--------|-------|-----------|
