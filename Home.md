@@ -20,6 +20,9 @@ java -jar SantoriniClient.jar cli dark
 java -jar SantoriniClient.jar cli light
 ```
 The default one is dark
+```
+java -jar SantoriniClient.jar cli
+```
 
 ## Server Setup ⚙️
 An overview about the server parameters <br/>
