@@ -25,7 +25,7 @@ java -jar SantoriniClient.jar cli
 ```
 
 ## Client Setup ⚙️
-An overview about the server parameters <br/>
+An overview about the client parameters request to establish a connection with the server <br/>
 |Parameter|Example|Description|
 |--------|-------|-----------|
 |⛩ Port| 1337 | Server Port |
