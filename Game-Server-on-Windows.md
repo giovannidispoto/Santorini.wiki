@@ -4,19 +4,19 @@
 2. Start it from Windows executable (recommended windows terminal)
 3. Start it through the launcher (requires windows terminal)
 
-### N.B:
+### - N.B:
 In all 3 cases it is recommended to use Windows Terminal to display the colors in the terminal and in this way to better follow its execution
 
-Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701)
+Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) | Look for it on the windows store if the link doesn't work
 
-### Which method is the simplest?
+### - Which method is the simplest?
 Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive<br><br>
 Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended, or you can download the lighter NO-JDK versions and insert the dependencies yourself as explained [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Game-Server-on-Windows/#how-to-use-the-no-jdk-versions)
 
 ***
 
 ## First Method: JAVA
-This point will not be treated as it requires a lot of knowledge such as: installing java, setting system paths or alternatively starting from jdk / bin, it is recommended only for expert users `Minimum version required 1.14`
+This point will not be treated as it requires a lot of knowledge such as: installing java, setting system paths or alternatively starting from jdk/bin, it is recommended only for expert users `Minimum Java version required 1.14`
 
 ***
 
@@ -30,7 +30,7 @@ Absolutely the simplest method, it is possible to download two versions of the s
 5. Drag the exe, which you find in the folder extracted before, in windows terminal (right in the middle of the prompt), you will see the path appear
 6. Click on the prompt and hit enter, the server will start
 
-### WARNING!!
+### - WARNING!!
 Never touch the extracted folder, you can change its position but not its contents
 
 ***
@@ -47,16 +47,25 @@ b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.
 c) Done this save the changes and from now on you can comfortably start the server through this launcher, if it doesn't work, check that you have installed windows terminal and that the launcher has been set correctly<br><br>
 d) We recommend leaving everything in the server folder and creating a link to the launcher<br><br>
 
-- [Video Guide](https://vimeo.com/424310588) Pass:`groupAM28-VideoGuides`
+- [Video Guide](https://vimeo.com/424310588) | Password : `groupAM28-VideoGuides`
 
 ***
-## Find Windows Programs at [W10](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/windows10)
+## Find Windows Files at [W10-GitRoot](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/windows10)
 
-- Full Server Password 7Z: groupAM28<br><br>
+- Complete Server | Password : groupAM28<br><br>
 ![completeServer.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/completeServer.png)
 
-- No-JDK Server Password: groupAM28 <br><br>
+- No-JDK Server | Password : groupAM28 <br><br>
 ![noJdkServer.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/noJdkServer.png)
 
-### How to use the No-JDK versions
-(You have to download the latest jdk zip package from [Java.NET](https://jdk.java.net/) , unzip it, change the folder name to `jdk` (Usually the original name is in the format:`jdk-14.0.1`) and put it in the folder where the server executable is located)
+<br>
+!! WARNING !!
+<br>
+Never touch the extracted folder, you can change its position but not its contents, the contents of the folder must be identical to the photos above, at most it can also contain the client executable
+
+### - How to use the No-JDK versions
+If you have already installed a version of Java > 1.14 on your system you can skip this point, in the worst case the executable will forward you to the site where you can download the latest jdk version and run the guide at this point<br><br>
+You have to download the latest jdk zip package from [Jdk.Java.NET](https://jdk.java.net/) , unzip it, change the folder name to `jdk` (Usually the original name is in the format:`jdk-14.0.1`) and put it in the folder where the server executable is located
+
+***
+
