@@ -25,7 +25,7 @@ Absolutely the simplest method, it is possible to download two versions of the s
 
 1. Extract the zip in a folder
 2. Inside you will find the executable and a jdk folder (do not touch)
-3. Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) if the link does not work download from the microsoft store and wait for it to be installed
+3. Download [Windows-Terminal](https://www.microsoft.com/store/productId/9N0DX20HK701) if the link does not work download from the microsoft store and wait for it to be installed
 4. Start windows terminal, you should find the command prompt as first tab
 5. Drag the exe, which you find in the folder extracted before, in windows terminal (right in the middle of the prompt), you will see the path appear
 6. Click on the prompt and hit enter, the server will start
