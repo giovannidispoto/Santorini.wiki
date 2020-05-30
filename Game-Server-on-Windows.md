@@ -1,0 +1,47 @@
+## What ways?
+
+1. Start it as a jar in your favorite console: ```java -jar server-name.jar```
+2. Start it from Windows executable (recommended windows terminal)
+3. Start it through the launcher (requires windows terminal)
+
+### N.B:
+In all 3 cases it is recommended to use Windows Terminal to display the colors in the terminal and in this way to better follow its execution
+
+Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701)
+
+### Which method is the simplest?
+Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive (Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended)
+
+***
+
+## First Method: JAVA
+This point will not be treated as it requires a lot of knowledge such as: installing java, setting system paths or alternatively starting from jdk / bin, it is recommended only for expert users `Minimum version required 1.14`
+
+***
+
+## Second Method: WINDOWS EXE
+Absolutely the simplest method, it is possible to download two versions of the server, a zip (complete) containing the exe and appropriate java, we will rely on this version:<br>
+
+1. Extract the zip in a folder
+2. Inside you will find the executable and a jdk folder (do not touch)
+3. Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) if the link does not work download from the microsoft store and wait for it to be installed
+4. Start windows terminal, you should find the command prompt as first tab
+5. Drag the exe, which you find in the folder extracted before, in windows terminal (right in the middle of the prompt), you will see the path appear
+6. Click on the prompt and hit enter, the server will start
+
+### WARNING!!
+Never touch the extracted folder, you can change its position but not its contents
+
+***
+## Third Method: WINDOWS LAUNCHER
+Follow the second method up to step 3, then:
+
+1. Download the launcher.bat for the server, or you can create it yourself with a text file
+```
+start wt -p "Prompt dei comandi" cmd /c C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.exe
+```
+2. Now you just have to modify the launcher with a text editor according to your configuration<br><br>
+a) `"Prompt dei comandi"` : indicates the profile of windows terminal on which the program will be launched, visible in `WS-Terminal> settings> profiles> name`, if you do not change it, the default console will be used, even if it is incorrect<br><br>
+b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.exe` : Indicates the path to the extracted exe, just replace that line with the path of your extracted exe<br><br>
+c) Done this save the changes and from now on you can comfortably start the server through this launcher, if it doesn't work, check that you have installed windows terminal and that the launcher has been set correctly<br><br>
+d) We recommend leaving everything in the server folder and creating a link to the launcher
