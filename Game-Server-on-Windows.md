@@ -44,4 +44,8 @@ start wt -p "Prompt dei comandi" cmd /c C:\Users\ProgettoFinale-IDS\Desktop\Sant
 a) `"Prompt dei comandi"` : indicates the profile of windows terminal on which the program will be launched, visible in `WS-Terminal> settings> profiles> name`, if you do not change it, the default console will be used, even if it is incorrect<br><br>
 b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.exe` : Indicates the path to the extracted exe, just replace that line with the path of your extracted exe<br><br>
 c) Done this save the changes and from now on you can comfortably start the server through this launcher, if it doesn't work, check that you have installed windows terminal and that the launcher has been set correctly<br><br>
-d) We recommend leaving everything in the server folder and creating a link to the launcher
+d) We recommend leaving everything in the server folder and creating a link to the launcher<br><br>
+
+***
+
+- Full Game Password 7Z: groupAM28
