@@ -47,6 +47,8 @@ b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.
 c) Done this save the changes and from now on you can comfortably start the server through this launcher, if it doesn't work, check that you have installed windows terminal and that the launcher has been set correctly<br><br>
 d) We recommend leaving everything in the server folder and creating a link to the launcher<br><br>
 
+- [Video Guide](https://vimeo.com/user94817828/review/424310588/e63795a00f) Pass:`groupAM28-VideoGuides`
+
 ***
 ## Find Windows Programs at [W10](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/windows10)
 - Full Server Password 7Z: groupAM28
