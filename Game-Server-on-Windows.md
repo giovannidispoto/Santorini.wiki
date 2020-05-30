@@ -10,7 +10,7 @@ In all 3 cases it is recommended to use Windows Terminal to display the colors i
 Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701)
 
 ### Which method is the simplest?
-Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive (Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended)
+Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive (Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended, or you can download the lighter NO-JDK versions and insert the dependencies yourself as explained [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Game-Server-on-Windows/#how-to-use-the-no-jdk-versions)
 
 ***
 
@@ -47,5 +47,8 @@ c) Done this save the changes and from now on you can comfortably start the serv
 d) We recommend leaving everything in the server folder and creating a link to the launcher<br><br>
 
 ***
-
-- Full Game Password 7Z: groupAM28
+## Find Windows Programs at [W10](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/windows10)
+- Full Server Password 7Z: groupAM28
+- No-JDK Server Password: groupAM28 <br>
+### How to use the No-JDK versions
+(You have to download the latest jdk zip package from [Java.NET](https://jdk.java.net/) , unzip it, change the folder name to `jdk` (Usually the original name is in the format:`jdk-14.0.1`) and put it in the folder where the server executable is located)
