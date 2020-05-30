@@ -7,7 +7,7 @@
 ### - N.B:
 In all 3 cases it is recommended to use Windows Terminal to display the colors in the terminal and in this way to better follow its execution
 
-Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) | Look for it on the windows store if the link doesn't work
+Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) | [MS-Store](https://www.microsoft.com/store/productId/9N0DX20HK701) | Look for it on the windows store if the link doesn't work
 
 ### - Which method is the simplest?
 Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive<br><br>
