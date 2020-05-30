@@ -51,7 +51,12 @@ d) We recommend leaving everything in the server folder and creating a link to t
 
 ***
 ## Find Windows Programs at [W10](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/windows10)
-- Full Server Password 7Z: groupAM28
-- No-JDK Server Password: groupAM28 <br>
+
+- Full Server Password 7Z: groupAM28<br><br>
+![completeServer.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/completeServer.png)
+
+- No-JDK Server Password: groupAM28 <br><br>
+![noJdkServer.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/noJdkServer.png)
+
 ### How to use the No-JDK versions
 (You have to download the latest jdk zip package from [Java.NET](https://jdk.java.net/) , unzip it, change the folder name to `jdk` (Usually the original name is in the format:`jdk-14.0.1`) and put it in the folder where the server executable is located)
