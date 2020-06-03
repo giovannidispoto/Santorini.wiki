@@ -12,8 +12,8 @@ Yes, it is optional and you can not use it
 
 ## Settings List
 One line for each setting (The order is not important)<br>
-1. [ServerPort]()
-2. [MaxNumLobbies]()
+1. [ServerPort](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt#1-serverport)
+2. [MaxNumLobbies](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt/#2-maxnumlobbies)
 ***
 ### 1) ServerPort
 ***
