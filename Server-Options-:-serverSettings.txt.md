@@ -19,7 +19,21 @@ One line for each setting (The order is not important)
 ```
 serverPort:4000
 ```
-N.B: Remember that you can choose a port between 1024 and 65535 inclusive, respect the syntax
+N.B:<br>
+- Remember that you can choose a port between 1024 and 65535 inclusive, respect the syntax<br><br>
+**DEFAULT: 1337**
+***
+
+### -MaxNumLobbies
+***
+2. Set the maximum number of ACTIVE lobbies that the server will manage:
+```
+maxNumLobbies:1
+```
+N.B:<br>
+- Remember that you can choose a number between 1 and 999 inclusive, respect the syntax<br>
+- Lobbies are considered active when the game is started<br><br>
+**DEFAULT: 5**
 ***
 
 ## What happens if I don't respect the syntax?
