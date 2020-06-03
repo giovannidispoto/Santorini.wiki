@@ -11,11 +11,13 @@ Yes, you can insert lines not useful to the program and in any order, remember t
 Yes, it is optional and you can not use it
 
 ## Settings List
-One line for each setting (The order is not important)
-
-### -ServerPort
+One line for each setting (The order is not important)<br>
+1. [ServerPort]()
+2. [MaxNumLobbies]()
 ***
-1. Set a different port for the server:
+### 1) ServerPort
+***
+- Set a different port for the server:
 ```
 serverPort:4000
 ```
@@ -24,9 +26,9 @@ N.B:<br>
 **DEFAULT: 1337**
 ***
 
-### -MaxNumLobbies
+### 2) MaxNumLobbies
 ***
-2. Set the maximum number of ACTIVE lobbies that the server will manage:
+- Set the maximum number of ACTIVE lobbies that the server will manage:
 ```
 maxNumLobbies:1
 ```
