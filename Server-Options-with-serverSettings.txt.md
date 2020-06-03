@@ -40,3 +40,6 @@ N.B:<br>
 
 ## What happens if I don't respect the syntax?
 The default values will be loaded
+
+## EXAMPLES:
+![serverSettingsExample](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/serverSettingsExample.png)
