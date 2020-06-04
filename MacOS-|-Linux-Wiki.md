@@ -33,3 +33,4 @@ An overview about the client parameters requested to establish a connection with
 |📦 Lobby Size| 2 | Number of the players allowed in the lobby |
 |✏️ Nickname | DarkAngel97 | Your username for the match |
 
+## Log Generator 📈
