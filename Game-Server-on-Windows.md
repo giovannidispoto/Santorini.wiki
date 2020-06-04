@@ -39,12 +39,12 @@ Follow the second method up to step 3, then:
 
 1. Download the launcher.bat for the server, or you can create it yourself with a text file
 ```
-start wt -p "Prompt dei comandi" cmd /c C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.exe
+start wt -p "Prompt dei comandi" cmd /c C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServer\SantoriniServerAM28.exe
 ```
 2. Now you just have to modify the launcher with a text editor according to your configuration<br><br>
 a) `"Prompt dei comandi"` : indicates the profile of windows terminal on which the program will be launched, visible in `WS-Terminal> settings> profiles> name`, <br><br>![wsTerminalCmdJson.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/wsTerminalCmdJson.png)
 <br> if you do not change it, the default console will be used, even if it is incorrect<br><br>
-b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServerAM28\SantoriniServerAM28.exe` : Indicates the path to the extracted exe, just replace that line with the path of your extracted exe<br><br>
+b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServer\SantoriniServerAM28.exe` : Indicates the path to the extracted exe, just replace that line with the path of your extracted exe<br><br>
 c) Done this save the changes and from now on you can comfortably start the server through this launcher, if it doesn't work, check that you have installed windows terminal and that the launcher has been set correctly<br><br>
 d) We recommend leaving everything in the server folder and creating a link to the launcher<br><br>
 
