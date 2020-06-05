@@ -12,7 +12,7 @@ Yes, it is optional and you can not use it
 
 ## Settings List
 One line for each setting (The order is not important)<br>
-1. [UniqueLogger](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/#1-uniquelogger)
+1. [UniqueLogger](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Client-Options-with-clientSettings.txt#1-uniquelogger)
 ***
 ### 1) UniqueLogger
 ***
