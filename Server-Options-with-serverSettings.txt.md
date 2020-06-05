@@ -14,6 +14,7 @@ Yes, it is optional and you can not use it
 One line for each setting (The order is not important)<br>
 1. [ServerPort](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt#1-serverport)
 2. [MaxNumLobbies](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt/#2-maxnumlobbies)
+3. [DebugMessages](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt/#3-debugmessages)
 ***
 ### 1) ServerPort
 ***
@@ -36,6 +37,20 @@ N.B:<br>
 - Remember that you can choose a number between 1 and 999 inclusive, respect the syntax<br>
 - Lobbies are considered active when the game is started<br><br>
 **DEFAULT: 5**
+***
+### 3) DebugMessages
+***
+- If true enable debug messages on the cli, If false they are not enabled:
+```
+debugMessages:true
+```
+or
+```
+debugMessages:false
+```
+N.B:<br>
+- Remember that you can choose only true or false, respect the syntax<br><br>
+**DEFAULT: false**
 ***
 
 ## What happens if I don't respect the syntax?
