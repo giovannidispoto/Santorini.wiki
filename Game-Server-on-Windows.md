@@ -51,7 +51,7 @@ d) We recommend leaving everything in the server folder and creating a link to t
 - [Video Guide](https://vimeo.com/424310588) | Password : `groupAM28-VideoGuides`
 
 ***
-## Find Windows Files at [W10-GitRoot](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/windows10)
+## Find Windows Files at GitHub Resources [W10-GitRoot](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/Github%20Resources/windows10)
 
 - Complete Server | Password : groupAM28<br><br>
 ![completeServer.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/completeServer.png)
