@@ -1,7 +1,9 @@
 # Choose which interface you want to play with
 - GUI (requires only the executable)<br>
+
 ![windowsGUI](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/windowsGUI.png)
 - CLI (requires Windows Subsystem for Linux (WSL) + install a font)<br>
+
 ![windowsCLI](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/windowsCLI.png)
 
 ## - GUI:
