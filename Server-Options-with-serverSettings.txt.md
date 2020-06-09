@@ -57,4 +57,4 @@ N.B:<br>
 The default values will be loaded
 
 ## EXAMPLES:
-![serverSettingsExample](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/serverSettingsExample.png) ![serverSettingsResults](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/serverSettingsResults.png)
+![serverSettingsExample](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/serverSettingsExample.png) ![serverSettingsResults](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/serverSettingsResults.png)
