@@ -18,7 +18,7 @@
 Absolutely the simplest method, it is possible to download two versions of the client, a zip (complete) containing the exe and appropriate java, we will rely on this version (zip-exe), you can simply double click on the exe or if you want to see the error / execution messages on console (apart):<br>
 
 1. Extract the zip in a folder
-2. Inside you will find the executable and a jdk folder (do not touch, there is also the no-JDK version)
+2. Inside you will find the executable and a jdk folder (do not touch, there is also the [No-JDK](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Game-Client-on-Windows#--how-to-use-the-no-jdk-versions) version)
 3. Drag the exe, which you find in the folder extracted before, in console (right in the middle of the prompt), you will see the path appear
 6. Click on the prompt and hit enter, the client GUI will start
 
@@ -31,6 +31,8 @@ Never touch the extracted folder, you can change its position but not its conten
 ### What ways?
 
 1. Start it as a jar in your WSL console: ```java -jar client-name.jar cli```
+
+- Complete Guide (with also link to tutor guide): [LINK](https://github.com/Gorlenah/StartJavaGameProject-CLI-W10)
 
 
 ***
@@ -47,6 +49,6 @@ Never touch the extracted folder, you can change its position but not its conten
 
 ### - How to use the No-JDK versions
 If you have already installed a version of Java > 1.14 on your system you can skip this point, in the worst case the executable will forward you to the site where you can download the latest jdk version and run the guide at this point<br><br>
-You have to download the latest jdk zip package from [Jdk.Java.NET](https://jdk.java.net/) , unzip it, change the folder name to `jdk` (Usually the original name is in the format:`jdk-14.0.1`) and put it in the folder where the client executable is located (identical to the photos above)
+You have to download the latest jdk zip package from [Jdk.Java.NET](https://jdk.java.net/) , unzip it, change the folder name to `jdk` (Usually the original name is in the format: `jdk-14.0.1`) and put it in the folder where the client executable is located (identical to the photos above)
 
 ***
