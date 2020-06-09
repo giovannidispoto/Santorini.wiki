@@ -44,6 +44,9 @@ Never touch the extracted folder, you can change its position but not its conten
 - No-JDK Client GUI | Password : groupAM28 <br><br>
 ![noJdkClientGUI](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/noJdkClientGUI.png)
 
+- Complete Client GUI | Password : groupAM28 <br><br>
+![completeClientGUI](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/completeClientGUI.png)
+
 <br>
 !! WARNING !!
 <br>
