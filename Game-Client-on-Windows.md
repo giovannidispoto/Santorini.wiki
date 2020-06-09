@@ -38,9 +38,11 @@ Never touch the extracted folder, you can change its position but not its conten
 ***
 ## Find Windows Files at GitHub Resources [W10-GitRoot](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/Github%20Resources/windows10)
 
-- Complete Client| Password : groupAM28<br><br>
+- Complete Client CLI (N.B: Cli does not have a no Jdk version) | Password : groupAM28<br><br>
+![completeClientCLI](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/completeClientCLI.png)
 
-- No-JDK Client| Password : groupAM28 <br><br>
+- No-JDK Client GUI | Password : groupAM28 <br><br>
+![noJdkClientGUI](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/noJdkClientGUI.png)
 
 <br>
 !! WARNING !!
