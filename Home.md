@@ -1,6 +1,4 @@
-<p align="center">
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Wiki%20Logo.png" width="689" height="154" />
-</p>
+![alt text](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Wiki%20Logo.png)
 
 ## Index 📦
 |System|Topic|Link|
