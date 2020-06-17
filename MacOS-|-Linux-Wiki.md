@@ -30,3 +30,4 @@ An overview about the client parameters requested to establish a connection with
 |✏️ Nickname | DarkAngel97 | Your username for the match |
 
 ## Log Generator 📈
+We have built inside the game a Log Generator system to keep an eye on the messages shared between the clients and the server. This has helped us to work together on a few bugs even if we were remote
