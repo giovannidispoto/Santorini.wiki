@@ -8,3 +8,4 @@
 |Linux|Usage|[- Client](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/MacOS-%7C-Linux-Wiki)|
 |Server|Options|[- ServerSettings](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt)|
 |Client|Options|[- ClientSettings](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Client-Options-with-clientSettings.txt)|
+|JAR|Files|[- Server & Client](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/Github%20Resources/multiOsJar)|
