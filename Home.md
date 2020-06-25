@@ -6,4 +6,4 @@
 |🌍 Overview|Usage|[Overview](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Overview-🌍)|
 |✉️ Messages|Information|[Messages](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Messages-✉%EF%B8%8F)|
 |⚙️ Settings|Usage|[Settings](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Settings-⚙%EF%B8%8F)|
-|💾 Windows Features|Extra|[Windows Features](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Server-Options-with-serverSettings.txt)|
+|💾 Windows Features|Extra|[Windows Features](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Windows-Features-💾)|
