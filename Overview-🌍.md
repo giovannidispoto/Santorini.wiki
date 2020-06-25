@@ -39,9 +39,21 @@ We have built inside the game a **Log Generator System** to keep an eye on the m
 ## Command Line Interface 👾
 The Command Line Interface (also known as **CLI**) allows you to play Santorini through your terminal app<br/>
 ❗️To use Santorini with the Command Line Interface just type ```java -jar SantoriniClient.jar cli``` inside your terminal app<br/><br/>
-Here there are a couple of screenshots :<br/>
+Here there are a couple of screenshots :<br/><br/>
+**Login Sample Screen**<br/>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CLILoginExample.png" width="40%">
+<br/>**Card Selection Sample Screen**<br/>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CLICardsExample.png" width="40%">
+<br/>**Match Sample Screen**<br/>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CLIBoardExample.png" width="40%">
 
 ## Graphic User Interface 📺
 The Graphic User Interface (also known as **GUI**) allows you to play Santorini through a colorful and mouse-friendly UI<br/>
 ❗️To use Santorini with the Graphic User Interface just type ```java -jar SantoriniClient.jar``` inside your terminal app<br/><br/>
-Here there are a couple of screenshots :<br/>
+Here there are a couple of screenshots :<br/><br/>
+**Login Sample Screen**<br/>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/LoginExample.png" width="40%">
+<br/>**Card Selection Sample Screen**<br/>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CardsExample.png" width="40%">
+<br/>**Match Sample Screen**<br/>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/BoardExample.png" width="40%">
