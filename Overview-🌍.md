@@ -10,23 +10,38 @@ To play a Santorini match you have to follow two simple steps inside your termin
 |📺 GUI|java -jar SantoriniClient.jar| Use the game with the GUI mode |
 
 ## Dark Mode 🦇
-You can choose which color scheme use for the match  
+You can choose which **Color Scheme** use for the match  
 ```
 java -jar SantoriniClient.jar cli dark
-java -jar SantoriniClient.jar cli light
+java -jar SantoriniClient.jar cli light 
 ```
-The default one is dark
+❗️Use the ```light``` configuration if you have a terminal with a light color background, such as white <br/><br/>
+The default option is dark
 ```
 java -jar SantoriniClient.jar cli
 ```
-## Client Setup ⚙️
-An overview about the client parameters requested to establish a connection with the server <br/>
+## Server Handshake 🦖
+The client must register himself to the server, in order to play a match<br/>
+This process is called **Handshake** and allows the client to establish a connection with the server<br/>
+After a successful handshaking phase the user can choose his nickname and the lobby size for the match<br/>
 |Parameter|Example|Description|
 |--------|-------|-----------|
-|⛩ Port| 1337 | Server Port |
 |🌍 IP| 127.0.2.1 | Server IP Address |
-|📦 Lobby Size| 2 | Number of the players allowed in the lobby |
-|✏️ Nickname | DarkAngel97 | Your username for the match |
+|⛩ Port| 1337 | Server Port |
+|📦 Lobby Size| 2 | Number of the players for the match |
+|✏️ Nickname | AstroWLAN | Username for the match |
+
+❗️The server allows just a single copy for each nickname (couldn't exist duplicates). A match will start when a lobby is filled</br>
 
 ## Log Generator 📈
-We have built inside the game a Log Generator system to keep an eye on the messages shared between the clients and the server. This has helped us to work together on a few bugs even if we were remote
+We have built inside the game a **Log Generator System** to keep an eye on the messages shared between the clients and the server. This has helped us to work together on a few bugs even if we were remote and to perform debugging on the code in an easier way, especially on the newtwork 
+
+## Command Line Interface 👾
+The Command Line Interface (also known as **CLI**) allows you to play Santorini through your terminal app<br/>
+❗️To use Santorini with the Command Line Interface just type ```java -jar SantoriniClient.jar cli``` inside your terminal app<br/><br/>
+Here there are a couple of screenshots :<br/>
+
+## Graphic User Interface 📺
+The Graphic User Interface (also known as **GUI**) allows you to play Santorini through a colorful and mouse-friendly UI<br/>
+❗️To use Santorini with the Graphic User Interface just type ```java -jar SantoriniClient.jar``` inside your terminal app<br/><br/>
+Here there are a couple of screenshots :<br/>
