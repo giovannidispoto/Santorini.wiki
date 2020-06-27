@@ -12,4 +12,4 @@
 <img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Messages/GodPowerMessage.png" width="20%"><br/>
 ***
 **Command Line Errors 🔥** : This message warns a client that an error occurred, and specify which kind of error happened<br/><br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Messages/CLIErrorMessage.png" width="50%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Messages/CLIErrorMessage.png" width="60%">
