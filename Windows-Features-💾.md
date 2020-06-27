@@ -1,6 +1,6 @@
 🎉 Special thanks to [Gorlenah](https://github.com/Gorlenah) for his work of semplification and improvement of the Windows experience 
 # Windows Client 🕹
-First of all you have to choose which interface you want to play with
+First of all you have to choose which kind of interface you want to play with
 |UI|Requirements|Launch Methods|
 |--|------------|-|
 |📺 GUI|Requires only the executable|• Console (as it's described in the [overview](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Overview-🌍) section) <br/> • Windows Executable (.exe)|
@@ -38,30 +38,27 @@ You can find all the Windows resources [here](https://github.com/giovannidispoto
 ❗️Never touch the extracted folder, you can change its position but not its contents, the contents of the folder must be identical to the photos above, at most it can also contain the server executable
 
 # Windows Server 📡
+First of all you have to choose a launch method to use the server
+|UI|Launch Methods|
+|--|-|
+|👾 CLI|• Console with ```java -jar server-name.jar``` <br/> • Windows Executable (recommended Windows terminal) <br/> • Launcher (requires Windows terminal)  |
 
-## What ways?
+❗️In all 3 cases it is recommended to use Windows Terminal to display the colors in the terminal and in this way to better follow its execution
 
-1. Start it as a jar in your favorite console: ```java -jar server-name.jar```
-2. Start it from Windows executable (recommended windows terminal)
-3. Start it through the launcher (requires windows terminal)
+💾 Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) | [MS-Store](https://www.microsoft.com/store/productId/9N0DX20HK701) | Look for it on the windows store if the link doesn't work
 
-### - N.B:
-In all 3 cases it is recommended to use Windows Terminal to display the colors in the terminal and in this way to better follow its execution
-
-Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) | [MS-Store](https://www.microsoft.com/store/productId/9N0DX20HK701) | Look for it on the windows store if the link doesn't work
-
-### - Which method is the simplest?
+### Methods Analysis
 Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive<br><br>
 Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended, or you can download the lighter NO-JDK versions and insert the dependencies yourself as explained [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Game-Server-on-Windows/#how-to-use-the-no-jdk-versions)
 
 ***
 
-## First Method: JAVA
+**First Method: JAVA**<br/>
 This point will not be treated as it requires a lot of knowledge such as: installing java, setting system paths or alternatively starting from jdk/bin, it is recommended only for expert users `Minimum Java version required 1.14`
 
 ***
 
-## Second Method: WINDOWS EXE
+**Second Method: WINDOWS EXE**<br/>
 Absolutely the simplest method, it is possible to download two versions of the server, a zip (complete) containing the exe and appropriate java, we will rely on this version:<br>
 
 1. Extract the zip in a folder
@@ -71,19 +68,19 @@ Absolutely the simplest method, it is possible to download two versions of the s
 5. Drag the exe, which you find in the folder extracted before, in windows terminal (right in the middle of the prompt), you will see the path appear
 6. Click on the prompt and hit enter, the server will start
 
-### - WARNING!!
-Never touch the extracted folder, you can change its position but not its contents
+❗️Never touch the extracted folder, you can change its position but not its contents
 
 ***
-## Third Method: WINDOWS LAUNCHER
+**Third Method: WINDOWS LAUNCHER**<br/>
 Follow the second method up to step 3, then:
 
 1. Download the launcher.bat for the server, or you can create it yourself with a text file
 ```
 start wt -p "Prompt dei comandi" cmd /c C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServer\SantoriniServerAM28.exe
 ```
-2. Now you just have to modify the launcher with a text editor according to your configuration<br><br>
-a) `"Prompt dei comandi"` : indicates the profile of windows terminal on which the program will be launched, visible in `WS-Terminal> settings> profiles> name`, <br><br>![wsTerminalCmdJson.png](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/WikiResources/Windows/wsTerminalCmdJson.png)
+2. Now you just have to modify the launcher with a text editor according to your configuration<br>
+a) `"Prompt dei comandi"` : indicates the profile of windows terminal on which the program will be launched, visible in `WS-Terminal> settings> profiles> name`<br>
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Windows%20Extra/wsTerminalCmdJson.png" width="40%">
 <br> if you do not change it, the default console will be used, even if it is incorrect<br><br>
 b) `C:\Users\ProgettoFinale-IDS\Desktop\SantoriniServer\SantoriniServerAM28.exe` : Indicates the path to the extracted exe, just replace that line with the path of your extracted exe<br><br>
 c) Done this save the changes and from now on you can comfortably start the server through this launcher, if it doesn't work, check that you have installed windows terminal and that the launcher has been set correctly<br><br>
