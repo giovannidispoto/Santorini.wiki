@@ -41,19 +41,19 @@ The Command Line Interface (also known as **CLI**) allows you to play Santorini 
 ❗️To use Santorini with the Command Line Interface just type ```java -jar SantoriniClient.jar cli``` inside your terminal app<br/><br/>
 Here there are a couple of screenshots :<br/><br/>
 **Login Sample Screen**<br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CLILoginExample.png" width="40%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Game/CLILoginExample.png" width="40%">
 <br/>**Card Selection Sample Screen**<br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CLICardsExample.png" width="40%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Game/CLICardsExample.png" width="40%">
 <br/>**Match Sample Screen**<br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CLIBoardExample.png" width="40%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Game/CLIBoardExample.png" width="40%">
 
 ## Graphic User Interface 📺
 The Graphic User Interface (also known as **GUI**) allows you to play Santorini through a colorful and mouse-friendly UI<br/>
 ❗️To use Santorini with the Graphic User Interface just type ```java -jar SantoriniClient.jar``` inside your terminal app<br/><br/>
 Here there are a couple of screenshots :<br/><br/>
 **Login Sample Screen**<br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/LoginExample.png" width="40%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Game/GUILoginExample.png" width="40%">
 <br/>**Card Selection Sample Screen**<br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/CardsExample.png" width="40%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Game/GUICardsExample.png" width="40%">
 <br/>**Match Sample Screen**<br/>
-<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/BoardExample.png" width="40%">
+<img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Game/GUIBoardExample.png" width="40%">
