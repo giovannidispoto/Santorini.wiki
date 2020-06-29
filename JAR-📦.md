@@ -1,5 +1,5 @@
 ## Bundled JAR 🧱
-We have already bundeled all you need to play the game inside the **DELIVERABLES** folder<br/>
+We have already bundled all you need to play the game inside the **DELIVERABLES** folder<br/>
 Inside this folder there is a sub-directory called **JAR** which contains the ```SantoriniClient.jar``` and the ```SantoriniServer.jar```<br/><br/>
 ❗️ We have decided to keep the client separated from the server just for a matter of order and functionalty<br/>
 Our server is "transparent" to the client. This means that one day in the future you will be able to create, for example, an iOS version of the game in Swift and you will be able to keep using the old server written in JAVA without any change to him<br/>
