@@ -1,4 +1,4 @@
-## Bundeled JAR 🧱
+## Bundled JAR 🧱
 We have already bundeled all you need to play the game inside the **DELIVERABLES** folder<br/>
 Inside this folder there is a sub-directory called **JAR** which contains the ```SantoriniClient.jar``` and the ```SantoriniServer.jar```<br/><br/>
 ❗️ We have decided to keep the client separated from the server just for a matter of order and functionalty<br/>
@@ -6,7 +6,7 @@ Our server is "transparent" to the client. This means that one day in the future
 
 ## Maven 🦉
 If you want to build again the packages you have just to go inside the Maven tab in IntelliJ and run the command ```package```<br/>
-You'll find the two new shiny JAR in the folder **TARGET** inside the project
+You'll find the two new shiny JAR in the folder **TARGET** inside the project<br/><br/>
 ❗️ This also performs all the **tests** that we have written for the game <br/>
 
 ## Tests 🔦
