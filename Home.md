@@ -3,9 +3,10 @@
 </p>
 
 
-## Index 📦
+## Index 📜
 |System|Topic|Link|
 |--------|-----|----|
+|📦 JAR|Deployment|[JAR](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/JAR-📦)|
 |🌍 Overview|Usage|[Overview](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Overview-🌍)|
 |✉️ Messages|Information|[Messages](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Messages-✉%EF%B8%8F)|
 |⚙️ Settings|Usage|[Settings](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Settings-⚙%EF%B8%8F)|
