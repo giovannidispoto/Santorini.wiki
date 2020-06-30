@@ -11,5 +11,5 @@
 **God Power 🏛** : This message appears when the user has to choice if he wants to use his god power<br/><br/>
 <img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Messages/GodPowerMessage.png" width="20%"><br/>
 ***
-**Command Line Errors 🔥** : This message warns a client that an error occurred, and specify which kind of error happened<br/><br/>
+**Command Line Errors 🔥** : This message warns a client that an error occurred, and specify which kind of error has happened<br/><br/>
 <img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Messages/CLIErrorMessage.png" width="60%">
