@@ -49,7 +49,7 @@ First of all you have to choose a launch method to use the server
 
 ### Methods Analysis
 Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive<br><br>
-Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended, or you can download the lighter NO-JDK versions and insert the dependencies yourself as explained [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Game-Server-on-Windows/#how-to-use-the-no-jdk-versions)
+Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended, or you can download the lighter NO-JDK versions and insert the dependencies yourself as explained [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Windows-Features-%F0%9F%92%BE#no-jdk-versions-%EF%B8%8F)
 
 ***
 
