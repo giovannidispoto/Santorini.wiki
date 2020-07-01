@@ -13,4 +13,4 @@
 |💾 Windows Features|Extra|[Windows Features](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Windows-Features-💾)|
 
 ## Gameplay 🍿
-We have recorded a sample match : 
+We have recorded a sample match : https://vimeo.com/434311886 | Password : `groupAM28`
