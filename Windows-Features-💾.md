@@ -12,7 +12,7 @@ First of all you have to choose which kind of interface you want to play with
 Absolutely the simplest method, it is possible to download two versions of the client, a zip (complete) containing the exe and appropriate java, we will rely on this version (zip-exe), you can simply double click on the exe or if you want to see the error / execution messages on console (apart):<br>
 
 1. Extract the zip in a folder
-2. Inside you will find the executable and a jdk folder (do not touch, there is also the [No-JDK](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Game-Client-on-Windows#--how-to-use-the-no-jdk-versions) version)
+2. Inside you will find the executable and a jdk folder (do not touch, there is also the [No-JDK](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Windows-Features-%F0%9F%92%BE#no-jdk-versions-%EF%B8%8F) version)
 3. Drag the exe, which you find in the folder extracted before, in console (right in the middle of the prompt), you will see the path appear
 4. Click on the prompt and hit enter, the client GUI will start
 Editing Game Client on Windows
