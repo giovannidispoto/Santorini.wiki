@@ -27,7 +27,7 @@ After a successful handshaking phase the user can choose his nickname and the lo
 |Parameter|Example|Description|
 |--------|-------|-----------|
 |🌍 IP| 127.0.2.1 | Server IP Address |
-|⛩ Port| 1337 | Server Port |
+|🚪 Port| 1337 | Server Port |
 |📦 Lobby Size| 2 | Number of the players for the match |
 |✏️ Nickname | AstroWLAN | Username for the match |
 
