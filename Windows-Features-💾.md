@@ -48,7 +48,7 @@ First of all you have to choose a launch method to use the server
 💾 Download [Windows-Terminal](https://www.microsoft.com/it-it/p/windows-terminal/9n0dx20hk701) | [MS-Store](https://www.microsoft.com/store/productId/9N0DX20HK701) | Look for it on the windows store if the link doesn't work
 
 ### Methods Analysis
-Surely methods 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive<br><br>
+Surely the simplest methods are 2 and 3, because they only require the installation of windows terminals, point 2 is by far the most intuitive<br><br>
 Remember there are multiple versions of the server, some of which have included java, the guide does not refer to the installation of java, therefore the full version is recommended, or you can download the lighter NO-JDK versions and insert the dependencies yourself as explained [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Windows-Features-%F0%9F%92%BE#no-jdk-versions-%EF%B8%8F)
 
 ***
