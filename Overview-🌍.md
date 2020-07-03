@@ -32,6 +32,7 @@ After a successful handshaking phase the user can choose his nickname and the lo
 |✏️ Nickname | AstroWLAN | Username for the match |
 
 ❗️The server allows just a single copy for each nickname (couldn't exist duplicates). A match will start when a lobby is filled</br>
+‼️ The server may refuses a nickname if it contains strange characters or if it's too long (based on defined regex rules)
 
 ## Log Generator 📈
 We have built inside the game a **Log Generator System** to keep an eye on the messages shared between the clients and the server. This has helped us to work together on a few bugs even if we were remote and to perform debugging on the code in an easier way, especially on the newtwork 
