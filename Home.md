@@ -1,6 +1,6 @@
 ## Index 📜
 |System|Topic|Link|
-|--------|-----|----|
+|:--|:--|:--|
 |📦 JAR|Deployment|[JAR](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/JAR-📦)|
 |✉️ Messages|Information|[Messages](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Messages-✉%EF%B8%8F)|
 |🌍 Overview|Usage|[Overview](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Overview-🌍)|
