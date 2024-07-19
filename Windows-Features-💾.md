@@ -1,14 +1,14 @@
 🎉 Special thanks to [Gorlenah](https://github.com/Gorlenah) for his work of semplification and improvement of the Windows experience 
-# Windows Client 🕹
+# Client 🕹
 First of all you have to choose which kind of interface you want to play with
 |UI|Requirements|Launch Methods|
-|--|------------|-|
+|:--|:--|:--|
 |📺 GUI|Requires only the executable|• Console (as it's described in the [overview](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Overview-🌍) section) <br/> • Windows Executable (.exe)|
 |👾 CLI|Requires WSL + install a font|• Console (as it's described in the [overview](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/wiki/Overview-🌍) section) <br/>|
 
 ❓ **WSL** is the Windows Subsystem for Linux
 
-### GUI with Windows Executable 
+### Windows GUI
 Absolutely the simplest method, it is possible to download two versions of the client, a zip (complete) containing the exe and appropriate java, we will rely on this version (zip-exe), you can simply double click on the exe or if you want to see the error / execution messages on console (apart):<br>
 
 1. Extract the zip in a folder
@@ -25,22 +25,23 @@ Editing Game Client on Windows
 ## Windows Resources 📦
 You can find all the Windows resources [here](https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/tree/master/Github%20Resources/windows10)
 
- • Complete Client CLI (N.B: Cli does not have a no Jdk version) | Password : groupAM28 <br/>
+ • **Complete Client CLI** <br> 
+> CLI does not have a no Jdk version <br>`Password : groupAM28` <br/>
 <img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Windows%20Extra/completeClientCLI.png" width="20%">
 
- • No-JDK Client GUI | Password : groupAM28 <br/> 
+ • **No-JDK Client GU**I <br>`Password : groupAM28` <br/> 
 <img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Windows%20Extra/noJdkClientGUI.png" width="20%">
 
 
- • Complete Client GUI | Password : groupAM28 <br/>
+ • **Complete Client GUI** <br>`Password : groupAM28` <br/>
 <img src="https://github.com/giovannidispoto/ing-sw-2020-Crippa-Dispoto-Facchinetti/blob/master/Github%20Resources/Screenshots/Windows%20Extra/completeClientGUI.png" width="20%">
 
 ❗️Never touch the extracted folder, you can change its position but not its contents, the contents of the folder must be identical to the photos above, at most it can also contain the server executable
 
-# Windows Server 📡
+# Server 📡
 First of all you have to choose a launch method to use the server
 |UI|Launch Methods|
-|--|-|
+|:--|:--|
 |👾 CLI|• Console with ```java -jar server-name.jar``` <br/> • Windows Executable (recommended Windows terminal) <br/> • Launcher (requires Windows terminal)  |
 
 ❗️In all 3 cases it is recommended to use Windows Terminal to display the colors in the terminal and in this way to better follow its execution
